@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 与 Keynote 双向转换"
+  short_description: "每次确认画布比例，保留可编辑分层、原始字重、颜色及手动换行"
+  default_prompt: "用 $ppt-keynote-convert 转换这份演示文稿，先和我确认画布比例。"
